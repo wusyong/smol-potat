@@ -12,11 +12,11 @@ documentation = "https://docs.rs/smol-potat"
 
 [dependencies]
 smol-potat-macro = { version = "0.6", path = "smol-potat-macro"}
-async-io = "1.3"
+async-io = "2.6"
 num_cpus = { version = "1.13", optional = true }
 
 [dev-dependencies]
-smol = "1.2"
+smol = "2"
 
 [features]
 auto = ["smol-potat-macro/auto", "num_cpus"]
@@ -25,3 +25,4 @@ auto = ["smol-potat-macro/auto", "num_cpus"]
 members = [
     "smol-potat-macro"
 ]
+
